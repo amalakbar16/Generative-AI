@@ -1,0 +1,119 @@
+# ==========================================
+# 1. File Video & Arsip Berukuran Besar (>100MB)
+# (GitHub membatasi max file 100MB, file di bawah ini wajib di-ignore)
+# ==========================================
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+video_demo_aplikasi_BFGAI.mp4.mp4
+BFGAI_Muhammad-Ikhlasul-Amal-Akbar.zip
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ==========================================
+# 2. Token, Kredensial & Secrets (KEAMANAN)
+# ==========================================
+.env
+.env.*
+*.env
+ngrok.yml
+*.key
+*.pem
+secrets.toml
+.streamlit/secrets.toml
+
+# ==========================================
+# 3. Model Weights, Checkpoints & Datasets (AI/ML)
+# ==========================================
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+*.h5
+*.tflite
+models/
+weights/
+checkpoints/
+cache/
+.cache/
+hf_cache/
+huggingface/
+
+# ==========================================
+# 4. Jupyter Notebook & Colab Checkpoints
+# ==========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ==========================================
+# 5. Python Cache & Environment
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ==========================================
+# 6. Streamlit & Log Files
+# ==========================================
+*.log
+.streamlit/
+generated_outputs/
+output/
+outputs/
+
+# ==========================================
+# 7. OS & Editor Artifacts
+# ==========================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE & Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.gemini/
